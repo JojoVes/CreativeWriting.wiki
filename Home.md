@@ -19,6 +19,8 @@ This is probably a decent way to list my writing when it's done enough to be add
 
 [This is Something](https://github.com/JojoVes/CreativeWriting/blob/WIP/Poems/ThisIsSomething.md)
 
+[Start From Now](https://github.com/JojoVes/CreativeWriting/blob/WIP/Poems/StartFromNow.md)
+
 **Dialogue**
 
-It will eventually make it to this list, but it's a very new kind of writing for me, so it's a struggle.
+[Brothel Queen: a radio drama](https://github.com/JojoVes/CreativeWriting/blob/WIP/Dialogue/BrothelQueen.md)
